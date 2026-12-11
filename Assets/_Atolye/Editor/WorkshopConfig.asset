@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e5a2bf5bcf33724ea3720fb4a422b8f, type: 3}
+  m_Name: WorkshopConfig
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::Workshop.EditorTools.WorkshopConfig
+  spike: {fileID: 3398223383681803302, guid: abe1eb8d4e2f9df4fa742bd4b83529ba, type: 3}
+  flag: {fileID: 7139364423792006188, guid: 23a234d27b6d9e14aac3a9a6616c95a3, type: 3}
+  platform: {fileID: 8818923452847768529, guid: 08ede9bd2d06a4341aa42255ea02623f, type: 3}
+  pointA: {fileID: 3445870450086483465, guid: 293a4b06c61b41140b2f59f2364196f5, type: 3}
+  pointB: {fileID: 6803891262627339209, guid: 93490b28b5f89e04c87dddccb6dea9b4, type: 3}
+  scoreUi: {fileID: 3912923383718039456, guid: 03f361e4efd38234aa79372bcad72dd7, type: 3}
+  timerUi: {fileID: 488307104111417198, guid: e5f0cf78f839c7240ad5a85d4763a3c3, type: 3}
+  livesUi: {fileID: 8269473829185009306, guid: 3c83dc7e1872f6c4cbb6bf626abeb77a, type: 3}
+  winPanel: {fileID: 218431452035699406, guid: 1925faaa6a7087d40a6f720c3c27dc2d, type: 3}
+  losePanel: {fileID: 7666790209864729453, guid: a58c5deb2bc99554598605ebf05194d6, type: 3}
+  spawner: {fileID: 3608770957096261539, guid: 48022ff3835b0cf4eba81715bd9d443d, type: 3}
+  panelApple: {fileID: 6613958257440220918, guid: 8913cf6869ca73149ad2cdecbd4c18a9, type: 3}
+  collectSound: {fileID: 8300000, guid: 7280fe8445761b14f96b6c231d50a4f5, type: 3}
+  winSound: {fileID: 8300000, guid: 19c3ad22a7a7cab4888f50ff0ca3803a, type: 3}
+  loseSound: {fileID: 8300000, guid: d2956875f2b52ad4f973f1e023833f73, type: 3}
+  walkSpeed: 6
+  jumpForce: 15
+  applePoints: 1
+  spawnInterval: 1
+  spawnWidth: 8
+  platformSpeed: 2
+  timerSeconds: 30
+  spinSpeed: 180
+  applePositions:
+  - {x: -3.5, y: 1.6}
+  - {x: 4.5, y: 0.4}
+  - {x: 0.4, y: -1.5}
+  - {x: 6.3, y: -1.5}
+  spikePositions:
+  - {x: -1.2, y: -2}
+  - {x: 2.2, y: -2}
+  - {x: 5, y: -2}
+  flagPosition: {x: 7.1, y: -1.5}
+  spawnerPosition: {x: 0, y: 6}
+  platformPosition: {x: 0.5, y: 2.2}
+  pointAPosition: {x: -0.5, y: 2.2}
+  pointBPosition: {x: 2.8, y: 2.2}
