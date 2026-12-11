@@ -1,6 +1,6 @@
-# Görev kartı M+ — Bitmişler için
+# Görev kartı M+: Bitmişler için
 
-> Kartını bitirdin, bloğunda herkes yürüyor mu? Yeşilsen önce komşu bloğa bak; sonra bunlardan birini dene.
+> Adımı bitirdin, yanındaki de yetişti mi? Önce ona bak; sonra bunlardan birini dene.
 
 ## İki bloğun mekaniğini birleştir
 
@@ -12,5 +12,3 @@
 ## Kartlarda olmayan bir mekanik kur, üç parçayla
 
 Sadece Add Component, alanlar ve UnityEvent. Örnek fikirler: dönen bir platform (Platform + Donen) · bir "kapı" (Bitis + SetActive ile bir duvarı kapat) · ikinci bölüme giden bayrak (SahneYukle).
-
-Bulduğun ama olmayan parçayı `ISTEK-KUTUSU.md`'ye yaz: bir sonraki derste o parça repo'da olsun.

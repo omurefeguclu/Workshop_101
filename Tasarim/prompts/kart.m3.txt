@@ -1,0 +1,8 @@
+LAYOUT: a 2x2 sticker sheet on a square canvas: exactly four separate illustrations, one per quadrant, each centered in its own quadrant and filling about 70% of it, all at a similar size. Wide empty background between them; nothing crosses the middle lines or touches the canvas edge. No frames, no borders, no panels around the stickers.
+The HERO (wherever it appears) is drawn exactly like the attached hero image (kahraman.duz.source.png): same mint-teal round blob body, leaf sprout, big glossy eyes, blush, lighter belly, short deep-teal feet. Other attached images, when named, show how that game object must look.
+
+BRIEF: four role stickers for a Unity beginner workshop card deck. The saw blade is exactly like the attached saw image (diken.duz.source.png).
+Top-left: the silver saw blade with two small angry eyebrows on its silver body and a mischievous look; next to it the HERO being whisked away inside a small spiral swirl of cream sparkles (a teleport swirl).
+Top-right: a big coral-red map location pin stuck into a small round grass patch, with a dotted cream ring on the grass around the pin's tip.
+Bottom-left: a chunky Unity-blue (#4c8cf5) cookie cutter shaped like the saw blade outline, and beside it three identical golden saw-shaped cookies in a neat row.
+Bottom-right: a small wooden painter's easel holding a canvas that shows a painting of the saw blade; a paint brush with a cream handle and coral tip leans on it, and a small paint palette with mint, yellow and coral blobs lies at its foot.

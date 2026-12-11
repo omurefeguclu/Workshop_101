@@ -1,0 +1,12 @@
+BRIEF: an animation pose sheet of the attached hero character (attached image kahraman.duz.source.png). Draw the SAME character: same shape, same mint-teal colors, same leaf sprout, same eyes, blush, belly patch, feet and outline. Take everything about the character from that image.
+Layout: exactly 8 poses in a neat grid of 4 columns x 2 rows on a wide 2:1 canvas. Every pose faces RIGHT. Every pose is drawn at the SAME scale (the same body size as the others), centered in its own equal cell, with wide empty background space between poses. Nothing overlaps, nothing touches another pose or the canvas edge.
+Row 1, left to right:
+1. IDLE: standing still, exactly like the reference.
+2. IDLE BREATH: same as 1 but the body slightly squashed (a little wider and a little shorter), feet on the ground.
+3. IDLE BLINK: same as 1 but both eyes closed as happy curved lines.
+4. RUN A: body leaning slightly forward, the front foot stepping forward, the back foot lifted behind, tiny arms swinging.
+Row 2, left to right:
+5. RUN B: mid-stride, both feet under the body, body bobbed slightly down.
+6. RUN C: body leaning slightly forward, the OTHER foot forward, the other foot lifted behind (mirror of the legs in RUN A).
+7. JUMP: body stretched a little taller and narrower, feet tucked together under it, both tiny arms raised up, open happy mouth.
+8. FALL: body slightly wider, both arms up, feet dangling apart below, small surprised round "o" mouth.

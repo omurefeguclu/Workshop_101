@@ -1,0 +1,41 @@
+{
+ "name": "kart.kaybettin",
+ "mode": "clean",
+ "work_size": [
+  3762,
+  3762
+ ],
+ "scale": 3.0,
+ "key": "#fb04fb",
+ "colors": 10,
+ "palette": [
+  "#fcaf7d",
+  "#748cdd",
+  "#fcfcfb",
+  "#243165",
+  "#fbf2d1",
+  "#2f336b",
+  "#a697d9",
+  "#c5cee4",
+  "#171716",
+  "#30203c"
+ ],
+ "paths": 20,
+ "nodes": 277,
+ "svg_kb": 9.6,
+ "contour_lost_pct": 0.0,
+ "silhouette_iou": 0.9992,
+ "palette_added": 0,
+ "soft_pairs": [
+  [
+   2.3,
+   0,
+   null,
+   false
+  ]
+ ],
+ "blend_pct": 2.06,
+ "reassigned_pct": 0.63,
+ "specks_merged": 131,
+ "fragments_merged": 18
+}

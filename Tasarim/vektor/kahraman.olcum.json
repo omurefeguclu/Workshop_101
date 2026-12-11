@@ -1,0 +1,32 @@
+{
+ "name": "kahraman",
+ "mode": "clean",
+ "work_size": [
+  3762,
+  3762
+ ],
+ "scale": 3.0,
+ "key": "#fb04fb",
+ "colors": 8,
+ "palette": [
+  "#fcb783",
+  "#fdfdfc",
+  "#a6f0d8",
+  "#7ec348",
+  "#47cfb2",
+  "#2b2142",
+  "#1e9481",
+  "#1a1a18"
+ ],
+ "paths": 14,
+ "nodes": 226,
+ "svg_kb": 8.2,
+ "contour_lost_pct": 0.0,
+ "silhouette_iou": 0.9981,
+ "palette_added": 0,
+ "soft_pairs": [],
+ "blend_pct": 1.52,
+ "reassigned_pct": 0.24,
+ "specks_merged": 0,
+ "fragments_merged": 0
+}

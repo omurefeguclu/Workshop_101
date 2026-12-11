@@ -37,3 +37,9 @@ crashlytics-build.properties
 # OS
 .DS_Store
 Thumbs.db
+
+# Tasarım hattının ara dosyaları
+/Tasarim/logs/
+/Tasarim/kartlar/_build/
+/Tasarim/inceleme/
+/Tasarim/akis/_akis.html

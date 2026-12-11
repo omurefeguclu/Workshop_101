@@ -1,6 +1,6 @@
-# Görev kartı 7 — Süre
+# Görev kartı 7: Süre
 
-> Herkes kendi laptopunda. Yeşil söyler, dokunmaz. **Bu adımın sahibi: Süre bloğu.**
+> Herkes kendi laptopunda, perdeyle birlikte kurar. **Bu adımın sahibi: Süre bloğu.**
 
 **Hedef:** üst ortada 30'dan geri sayan süre; bitince **KAYBETTİN**.
 
@@ -20,5 +20,9 @@
 - **Süre hiç saymıyor** → Baslangicta Calis işaretli olmalı.
 
 Cevap sahnesi: `Cevaplar/Adim-7`
+
+## Sayı dakikası (adımın sonunda)
+
+Play'e bas, şu sayılarla oyna: **Sure** (10-90). Aralığın dışına çıkmak serbest. Bloğunuz birini seçsin, Play'i durdurun; sözcünüz sayıyı söyler, perdedeki oyuna o sayı girer.
 
 **Zilde:** *"Süre bitince ne oldu? Bitiş kartındaki hangi parçayı burada yine kullandınız?"*

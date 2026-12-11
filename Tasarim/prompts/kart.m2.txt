@@ -1,0 +1,8 @@
+LAYOUT: a 2x2 sticker sheet on a square canvas: exactly four separate illustrations, one per quadrant, each centered in its own quadrant and filling about 70% of it, all at a similar size. Wide empty background between them; nothing crosses the middle lines or touches the canvas edge. No frames, no borders, no panels around the stickers.
+The HERO (wherever it appears) is drawn exactly like the attached hero image (kahraman.duz.source.png): same mint-teal round blob body, leaf sprout, big glossy eyes, blush, lighter belly, short deep-teal feet. Other attached images, when named, show how that game object must look.
+
+BRIEF: four role stickers for a Unity beginner workshop card deck. The apple is exactly like the attached apple image (elma.duz.source.png).
+Top-left: the HERO happily hugging a big shiny red apple, with three small sunflower-yellow sparkle stars around.
+Top-right: the HERO jumping to the right THROUGH a big round hoop drawn as a dashed bright lime-green (#7be35a) ring seen at an angle: part of the ring passes in front of the hero, part behind it, the hero is in the middle of passing through, happy face.
+Bottom-left: a round glass jar (pale lavender glass with a white shine stripe, indigo lid) filled with small red apples, with a golden star badge on the jar's front.
+Bottom-right: a floating rounded-rectangle screen like a tablet screen (night-indigo border, pale lavender glass with one diagonal white shine), with a small sunflower-yellow rounded badge stuck on its top-right corner holding a tiny red apple icon.

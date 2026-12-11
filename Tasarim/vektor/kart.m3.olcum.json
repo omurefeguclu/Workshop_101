@@ -1,0 +1,48 @@
+{
+ "name": "kart.m3",
+ "mode": "clean",
+ "work_size": [
+  3762,
+  3762
+ ],
+ "scale": 3.0,
+ "key": "#f905f8",
+ "colors": 17,
+ "palette": [
+  "#fef6df",
+  "#7fbc46",
+  "#858aa0",
+  "#fa873d",
+  "#1c1b18",
+  "#acebd9",
+  "#259d88",
+  "#a59dd9",
+  "#fbbd89",
+  "#fcfcfc",
+  "#f35457",
+  "#fcc73d",
+  "#4acdb0",
+  "#5099f8",
+  "#c3cce1",
+  "#cb7c3c",
+  "#2f1c45"
+ ],
+ "paths": 99,
+ "nodes": 1405,
+ "svg_kb": 47.4,
+ "contour_lost_pct": 0.21,
+ "silhouette_iou": 0.9917,
+ "palette_added": 0,
+ "soft_pairs": [
+  [
+   3.6,
+   1,
+   null,
+   false
+  ]
+ ],
+ "blend_pct": 5.24,
+ "reassigned_pct": 0.81,
+ "specks_merged": 290,
+ "fragments_merged": 5
+}

@@ -1,0 +1,8 @@
+LAYOUT: a 2x2 sticker sheet on a square canvas: exactly four separate illustrations, one per quadrant, each centered in its own quadrant and filling about 70% of it, all at a similar size. Wide empty background between them; nothing crosses the middle lines or touches the canvas edge. No frames, no borders, no panels around the stickers.
+The HERO (wherever it appears) is drawn exactly like the attached hero image (kahraman.duz.source.png): same mint-teal round blob body, leaf sprout, big glossy eyes, blush, lighter belly, short deep-teal feet. Other attached images, when named, show how that game object must look.
+
+BRIEF: four role stickers for a Unity beginner workshop card deck. The saw blade is exactly like the attached saw image (diken.duz.source.png); the platform is exactly like the attached platform image (platform.duz.source.png) but shorter.
+Top-left: a small fluffy lavender cloud dropping three small saw blades that fall at different heights below it.
+Top-right: a wooden metronome (pyramid shape, swinging arm tilted to one side) standing next to a sunflower-yellow measuring tape partly unrolled horizontally (only tick marks on the tape, no numbers).
+Bottom-left: the HERO riding on top of the floating wooden platform, with short horizontal motion lines on both sides of the platform.
+Bottom-right: two map location pins standing on a short grass strip, a sunflower-yellow pin on the left and a warm-orange pin on the right, connected by a curved dotted cream path between them.

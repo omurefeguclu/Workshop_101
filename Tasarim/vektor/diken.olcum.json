@@ -1,0 +1,29 @@
+{
+ "name": "diken",
+ "mode": "clean",
+ "work_size": [
+  3762,
+  3762
+ ],
+ "scale": 3.0,
+ "key": "#03f904",
+ "colors": 5,
+ "palette": [
+  "#fefefe",
+  "#f55258",
+  "#c4cce4",
+  "#7e8498",
+  "#302240"
+ ],
+ "paths": 8,
+ "nodes": 271,
+ "svg_kb": 9.9,
+ "contour_lost_pct": 0.01,
+ "silhouette_iou": 0.998,
+ "palette_added": 0,
+ "soft_pairs": [],
+ "blend_pct": 2.14,
+ "reassigned_pct": 0.4,
+ "specks_merged": 0,
+ "fragments_merged": 0
+}

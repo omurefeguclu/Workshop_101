@@ -1,0 +1,8 @@
+LAYOUT: a 2x2 sticker sheet on a square canvas: exactly four separate illustrations, one per quadrant, each centered in its own quadrant and filling about 70% of it, all at a similar size. Wide empty background between them; nothing crosses the middle lines or touches the canvas edge. No frames, no borders, no panels around the stickers.
+The HERO (wherever it appears) is drawn exactly like the attached hero image (kahraman.duz.source.png): same mint-teal round blob body, leaf sprout, big glossy eyes, blush, lighter belly, short deep-teal feet. Other attached images, when named, show how that game object must look.
+
+BRIEF: four role stickers for a Unity beginner workshop card deck.
+Top-left: the HERO falling down happily, body slightly stretched tall, both tiny arms up, three short vertical speed lines above it; beside it a small round dark-grey iron kettlebell falling too.
+Top-right: the HERO standing calmly inside a thin bright lime-green (#7be35a) rectangular outline box with small square lime-green handles at its four corners, like a selection box drawn around it; the box just fits around the hero with a little gap.
+Bottom-left: the HERO running fast to the right with three small cream dust puffs behind its feet; next to it a small cluster of four chunky cream keyboard keys arranged like arrow keys (one key on top, three keys below), the keycaps are blank.
+Bottom-right: a chunky block of ground (bright green grass top, brown soil body, like a slice of the game's ground) with a blank cream gift-tag label hanging on a little string from its side; the HERO stands on top of the block.

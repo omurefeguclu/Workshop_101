@@ -1,0 +1,1 @@
+EXCEPTION: the bottom-left toy block shows ONE big letter A; that single letter is the only lettering allowed in the image.

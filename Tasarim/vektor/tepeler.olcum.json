@@ -1,0 +1,50 @@
+{
+ "name": "tepeler",
+ "mode": "clean",
+ "work_size": [
+  5826,
+  2427
+ ],
+ "scale": 3.0,
+ "key": "#f804f9",
+ "colors": 7,
+ "palette": [
+  "#b8733c",
+  "#3c8085",
+  "#34757c",
+  "#3dcaad",
+  "#209580",
+  "#157567",
+  "#302046"
+ ],
+ "paths": 17,
+ "nodes": 434,
+ "svg_kb": 14.8,
+ "contour_lost_pct": 0.0,
+ "silhouette_iou": 0.9961,
+ "palette_added": 0,
+ "soft_pairs": [
+  [
+   3.8,
+   17,
+   null,
+   false
+  ],
+  [
+   4.1,
+   0,
+   null,
+   false
+  ],
+  [
+   5.9,
+   0,
+   null,
+   false
+  ]
+ ],
+ "blend_pct": 2.07,
+ "reassigned_pct": 0.43,
+ "specks_merged": 3,
+ "fragments_merged": 1
+}

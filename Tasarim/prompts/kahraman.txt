@@ -1,0 +1,3 @@
+BRIEF: the game's HERO character, front three-quarter view, standing idle, facing right, centered on a square canvas.
+The hero is a small round mint-teal blob creature, shaped like a soft gumdrop or mochi: slightly wider at the bottom, rounded top. A single tiny two-leaf sprout grows from the top of its head (leaf green). Two big glossy eyes set wide apart, tiny smile, peach-coral blush. Two short stubby rounded feet (deep teal) at the bottom, two tiny nub arms on its sides. A lighter mint belly patch. Proportions: body about as wide as tall, feet very short. Happy, curious, lovable.
+The character fills about 70% of the canvas height. Draw only the character.

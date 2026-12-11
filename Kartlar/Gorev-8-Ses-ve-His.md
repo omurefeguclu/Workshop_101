@@ -1,6 +1,6 @@
-# Görev kartı 8 — Ses ve his
+# Görev kartı 8: Ses ve his
 
-> Herkes kendi laptopunda. Yeşil söyler, dokunmaz. **Bu adımın sahibi: Ses ve his bloğu.**
+> Herkes kendi laptopunda, perdeyle birlikte kurar. **Bu adımın sahibi: Ses ve his bloğu.**
 
 **Hedef:** elma toplanınca ses, kazanınca ses, dönen dikenler, Oyuncu'yu takip eden kamera.
 
@@ -20,5 +20,9 @@
 - **Kamera kayboldu, ekran boş** → KameraTakip → Ofset'in Z'si −10 olmalı.
 
 Cevap sahnesi: `Cevaplar/Adim-8`
+
+## Sayı dakikası (adımın sonunda)
+
+Play'e bas, şu sayılarla oyna: Diken → Donen → **Hiz** (-360 ile 720) · KameraTakip → **Yumusaklik** (0-0,5) · SesCal → **Ses Seviyesi** (0,2-1). Aralığın dışına çıkmak serbest. Bloğunuz birini seçsin, Play'i durdurun; sözcünüz sayıyı söyler, perdedeki oyuna o sayı girer.
 
 **Zilde:** *"Hangisi oyunun hissini en çok değiştirdi?"*

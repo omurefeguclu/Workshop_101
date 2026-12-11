@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 
 namespace Workshop.EditorTools
 {
-    // Atölye → Kurulum Paneli: installs the mechanics of groups that did not form, in one click (end of session),
+    // Atölye → Hızlı Kurulum Paneli: installs the mechanics of groups that did not form, in one click (end of session),
     // and "Bu adıma kadar kur" catches up someone who fell behind (only with a helper's OK).
     public class SetupPanelWindow : EditorWindow
     {
@@ -17,10 +17,10 @@ namespace Workshop.EditorTools
         private int catchUpStep = 4;
         private GUIStyle missingStyle, partialStyle, installedStyle;
 
-        [MenuItem("Atölye/Kurulum Paneli")]
+        [MenuItem("Atölye/Hızlı Kurulum Paneli")]
         private static void Open()
         {
-            var window = GetWindow<SetupPanelWindow>("Kurulum Paneli");
+            var window = GetWindow<SetupPanelWindow>("Hızlı Kurulum Paneli");
             window.minSize = new Vector2(300, 360);
         }
 

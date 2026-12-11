@@ -1,0 +1,83 @@
+{
+ "name": "gokyuzu",
+ "mode": "clean",
+ "work_size": [
+  4344,
+  3258
+ ],
+ "scale": 3.0,
+ "key": null,
+ "colors": 4,
+ "palette": [
+  "#2e1a44",
+  "#fcf3d3",
+  "#33204b",
+  "#01fe07"
+ ],
+ "paths": 53,
+ "nodes": 355,
+ "svg_kb": 13.0,
+ "contour_lost_pct": 0.13,
+ "silhouette_iou": 1.0,
+ "palette_added": 0,
+ "soft_pairs": [
+  [
+   2.0,
+   0,
+   null,
+   false
+  ],
+  [
+   2.3,
+   3324,
+   0.06,
+   true
+  ],
+  [
+   2.5,
+   3230,
+   0.14,
+   true
+  ],
+  [
+   3.3,
+   3601,
+   0.09,
+   true
+  ],
+  [
+   4.1,
+   3188,
+   0.08,
+   true
+  ],
+  [
+   4.1,
+   3340,
+   0.08,
+   true
+  ],
+  [
+   4.3,
+   3550,
+   0.08,
+   true
+  ],
+  [
+   4.6,
+   3417,
+   0.08,
+   true
+  ],
+  [
+   5.5,
+   0,
+   null,
+   false
+  ]
+ ],
+ "blend_pct": 36.62,
+ "reassigned_pct": 0.18,
+ "specks_merged": 220,
+ "fragments_merged": 27
+}

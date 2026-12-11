@@ -1,6 +1,6 @@
-# Görev kartı 3 — Tehlike
+# Görev kartı 3: Tehlike
 
-> Herkes kendi laptopunda. Yeşil söyler, dokunmaz. **Bu adımın sahibi: Tehlike bloğu.**
+> Herkes kendi laptopunda, perdeyle birlikte kurar. **Bu adımın sahibi: Tehlike bloğu.**
 
 **Hedef:** dikene değen Oyuncu başa döner.
 
@@ -20,5 +20,9 @@
 - **Oyuncu doğar doğmaz yine başa dönüyor** → Baslangic dikenin üstünde; Baslangic'i ya da dikeni taşı.
 
 Cevap sahnesi: `Cevaplar/Adim-3`
+
+## Sayı dakikası (adımın sonunda)
+
+Play'e bas, şu sayılarla oyna: kaç diken (2-6) ve nerede · Oyuncu nereden başlasın (**Baslangic** → **Position X**). Aralığın dışına çıkmak serbest. Bloğunuz birini seçsin, Play'i durdurun; sözcünüz sayıyı söyler, perdedeki oyuna o sayı girer.
 
 **Zilde:** *"Dikenden başa dönen el kaldırsın."*

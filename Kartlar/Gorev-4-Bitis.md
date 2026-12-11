@@ -1,6 +1,6 @@
-# Görev kartı 4 — Bitiş
+# Görev kartı 4: Bitiş
 
-> Herkes kendi laptopunda. Yeşil söyler, dokunmaz. **Bu adımın sahibi: Bitiş bloğu.**
+> Herkes kendi laptopunda, perdeyle birlikte kurar. **Bu adımın sahibi: Bitiş bloğu.**
 
 **Hedef:** bayrağa değince ekrana **KAZANDIN** gelir; **R** ile baştan.
 
@@ -21,5 +21,9 @@
 - **Hiçbir şey olmuyor** → Console'a bak; Dokununca listesi boş olabilir (adım 4–6).
 
 Kısa yol: `Cevaplar/Adim-4`'ü aç, Bayrak'ın Inspector'ını kendininkiyle yan yana karşılaştır.
+
+## Sayı dakikası (adımın sonunda)
+
+Play'e bas, bayrağın yeriyle oyna: Scene'de W ile taşı, Inspector'da **Position X** ve **Y**'yi oku. Bloğunuz bir yer seçsin, Play'i durdurun; sözcünüz iki sayıyı söyler, perdedeki oyuna o sayılar girer.
 
 **Zilde:** *"Bayrakta kazanan el kaldırsın. Bunu hangi satır kodla yaptınız?"*

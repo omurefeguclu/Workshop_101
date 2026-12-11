@@ -1,6 +1,6 @@
-# Görev kartı 2 — Toplama ve skor
+# Görev kartı 2: Toplama ve skor
 
-> Herkes kendi laptopunda. Yeşil söyler, dokunmaz. **Bu adımın sahibi: Toplama ve skor bloğu.**
+> Herkes kendi laptopunda, perdeyle birlikte kurar. **Bu adımın sahibi: Toplama ve skor bloğu.**
 
 **Hedef:** Oyuncu değince yok olan elmalar, sağ üstte artan bir skor.
 
@@ -21,5 +21,9 @@
 - **Elmalar üst üste** → Scene'de seç, **W** tuşuyla oklarını çıkar, taşı.
 
 Cevap sahnesi: `Cevaplar/Adim-2`
+
+## Sayı dakikası (adımın sonunda)
+
+Play'e bas, şu sayılarla oyna: Elma → **Puan** (1-10) · sahnede kaç elma (3-10) · SkorMetni → **Font Size** (36-96). Aralığın dışına çıkmak serbest. Bloğunuz birini seçsin, Play'i durdurun; sözcünüz sayıyı söyler, perdedeki oyuna o sayı girer.
 
 **Zilde:** *"Skoru yazan el kaldırsın. Elmayı kaç kez yaptınız, kaç kez koydunuz?"*

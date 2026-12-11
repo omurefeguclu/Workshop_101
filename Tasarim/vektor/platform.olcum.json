@@ -1,0 +1,38 @@
+{
+ "name": "platform",
+ "mode": "clean",
+ "work_size": [
+  6516,
+  2172
+ ],
+ "scale": 3.0,
+ "key": "#f806f9",
+ "colors": 7,
+ "palette": [
+  "#c5cee1",
+  "#976239",
+  "#bf743f",
+  "#db9764",
+  "#73ba4a",
+  "#8a502c",
+  "#2d2441"
+ ],
+ "paths": 25,
+ "nodes": 477,
+ "svg_kb": 16.1,
+ "contour_lost_pct": 0.01,
+ "silhouette_iou": 0.9989,
+ "palette_added": 0,
+ "soft_pairs": [
+  [
+   5.3,
+   0,
+   null,
+   false
+  ]
+ ],
+ "blend_pct": 2.68,
+ "reassigned_pct": 0.64,
+ "specks_merged": 9,
+ "fragments_merged": 0
+}

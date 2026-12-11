@@ -1,6 +1,6 @@
-# Görev kartı 5 — Düşen engel
+# Görev kartı 5: Düşen engel
 
-> Herkes kendi laptopunda. Yeşil söyler, dokunmaz. **Bu adımın sahibi: Düşen engel bloğu.**
+> Herkes kendi laptopunda, perdeyle birlikte kurar. **Bu adımın sahibi: Düşen engel bloğu.**
 
 **Hedef:** gökten diken yağıyor.
 
@@ -18,5 +18,9 @@
 - **Dikenler havada asılı** → Diken prefab'ının Rigidbody 2D'si silinmiş; Prefabs → Diken'i seç, kontrol et.
 
 Cevap sahnesi: `Cevaplar/Adim-5`
+
+## Sayı dakikası (adımın sonunda)
+
+Play'e bas, şu sayılarla oyna: **Aralik** (0,3-3) · **Genislik** (2-14) · Diken prefab'ında **Gravity Scale** (0,2-3). Aralığın dışına çıkmak serbest. Bloğunuz birini seçsin, Play'i durdurun; sözcünüz sayıyı söyler, perdedeki oyuna o sayı girer.
 
 **Zilde:** *"Diken yağan el kaldırsın."*

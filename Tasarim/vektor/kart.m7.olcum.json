@@ -1,0 +1,90 @@
+{
+ "name": "kart.m7",
+ "mode": "clean",
+ "work_size": [
+  3762,
+  3762
+ ],
+ "scale": 3.0,
+ "key": "#fa04fa",
+ "colors": 23,
+ "palette": [
+  "#c17944",
+  "#4ed2b1",
+  "#fdf6d5",
+  "#9b532e",
+  "#3f3e78",
+  "#f95e5b",
+  "#a6ebd7",
+  "#f47436",
+  "#de9221",
+  "#25957c",
+  "#7a8ddf",
+  "#7dbe47",
+  "#c1cbe1",
+  "#21201f",
+  "#fdda63",
+  "#fdeaa7",
+  "#fdfdfc",
+  "#fcba82",
+  "#f8912d",
+  "#844a2f",
+  "#fdc32c",
+  "#ae9cd6",
+  "#2b1a3b"
+ ],
+ "paths": 88,
+ "nodes": 868,
+ "svg_kb": 29.9,
+ "contour_lost_pct": 0.0,
+ "silhouette_iou": 0.9925,
+ "palette_added": 0,
+ "soft_pairs": [
+  [
+   4.7,
+   0,
+   null,
+   false
+  ],
+  [
+   4.8,
+   0,
+   null,
+   false
+  ],
+  [
+   5.2,
+   0,
+   null,
+   false
+  ],
+  [
+   5.3,
+   0,
+   null,
+   false
+  ],
+  [
+   5.9,
+   654,
+   0.93,
+   false
+  ],
+  [
+   6.6,
+   0,
+   null,
+   false
+  ],
+  [
+   6.9,
+   0,
+   null,
+   false
+  ]
+ ],
+ "blend_pct": 4.31,
+ "reassigned_pct": 1.46,
+ "specks_merged": 113,
+ "fragments_merged": 0
+}

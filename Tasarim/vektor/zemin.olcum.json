@@ -1,0 +1,30 @@
+{
+ "name": "zemin",
+ "mode": "clean",
+ "work_size": [
+  6516,
+  2172
+ ],
+ "scale": 3.0,
+ "key": "#f907f8",
+ "colors": 6,
+ "palette": [
+  "#fdefd4",
+  "#bb733c",
+  "#834d2a",
+  "#6dbb4a",
+  "#4a8730",
+  "#312748"
+ ],
+ "paths": 15,
+ "nodes": 268,
+ "svg_kb": 9.4,
+ "contour_lost_pct": 0.0,
+ "silhouette_iou": 0.9967,
+ "palette_added": 0,
+ "soft_pairs": [],
+ "blend_pct": 2.31,
+ "reassigned_pct": 0.36,
+ "specks_merged": 0,
+ "fragments_merged": 0
+}

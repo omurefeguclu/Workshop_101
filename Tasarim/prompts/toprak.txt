@@ -1,0 +1,2 @@
+BRIEF: a square seamless underground soil texture for a cute 2D platformer, full-bleed: the whole canvas is warm medium-dark brown soil (#8a5532) with sparse scattered small rounded pebbles in two flat browns and a few tiny cream specks, evenly spread, all small and calm. No grass, no sky, no border, no outline around the canvas.
+Style anchor: the attached hero image shows the outline and flat style to match; do NOT draw the hero.

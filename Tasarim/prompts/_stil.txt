@@ -1,0 +1,7 @@
+STYLE (shared by every image of this set — a cute 2D platformer made in a beginner Unity workshop):
+- Cute, cozy, friendly flat vector illustration, like a polished modern indie mobile game sticker set. Chunky, soft, rounded shapes; nothing sharp-looking except where the brief says so.
+- Palette (reuse these exact hues): mint teal #3fcfae (hero), deep teal #23907c, coral red #f2545b, sunflower yellow #ffc93c, warm orange #ff9248, cream #fff4dc, lavender #a99bdc, periwinkle #6f7fd8, night indigo #2e3266, soft peach #ffb38a, leaf green #6cc04a, wood brown #b5713f, silver grey #c9d1e6.
+- Every object has a constant-width dark plum outline (#2b2340), about 1/90 of the canvas width.
+- Shading is cel shading only: at most ONE flat darker tone and ONE flat lighter tone per part, plus small white highlight shapes on glossy things.
+- Faces: big glossy black oval eyes with one white sparkle each, a tiny simple smile, small soft peach-coral oval blush on the cheeks (never pink, never magenta).
+- Clean, simple, readable at small size. No tiny clutter.

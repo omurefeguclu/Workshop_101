@@ -1,0 +1,8 @@
+LAYOUT: a 2x2 sticker sheet on a square canvas: exactly four separate illustrations, one per quadrant, each centered in its own quadrant and filling about 70% of it, all at a similar size. Wide empty background between them; nothing crosses the middle lines or touches the canvas edge. No frames, no borders, no panels around the stickers.
+The HERO (wherever it appears) is drawn exactly like the attached hero image (kahraman.duz.source.png): same mint-teal round blob body, leaf sprout, big glossy eyes, blush, lighter belly, short deep-teal feet. Other attached images, when named, show how that game object must look.
+
+BRIEF: four role stickers for a Unity beginner workshop card deck.
+Top-left: a soft fluffy cream pillow with a light lavender feather resting on top of it.
+Top-right: the HERO happily hugging a big jigsaw puzzle piece (mint with a sunflower-yellow inner shade).
+Bottom-left: the HERO wearing a tiny sunflower-yellow builder hard hat and holding a small silver wrench in one tiny hand, determined happy face.
+Bottom-right: the HERO with a small leaf-green round helper badge pinned on its body, pointing forward with one tiny arm and talking happily with an open mouth, a small empty cream speech bubble next to its head.

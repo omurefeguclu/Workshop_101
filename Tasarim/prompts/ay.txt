@@ -1,0 +1,2 @@
+BRIEF: a cute full moon for the sky of a 2D platformer: a round cream-yellow (#fff4dc) moon with one flat warm-cream darker crescent cel-shade on its lower-right side and three soft rounded craters in a slightly darker cream, plus a gentle sleepy face: two closed curved eyes and a tiny smile, small peach blush. Perfectly centered and round on a square canvas, filling about 75% of it. Draw only the moon.
+Style anchor: the attached hero image shows the outline weight and face style to match; do NOT draw the hero.

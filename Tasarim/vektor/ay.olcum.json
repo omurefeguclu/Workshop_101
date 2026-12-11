@@ -1,0 +1,28 @@
+{
+ "name": "ay",
+ "mode": "clean",
+ "work_size": [
+  3762,
+  3762
+ ],
+ "scale": 3.0,
+ "key": "#fb05fa",
+ "colors": 4,
+ "palette": [
+  "#fcb481",
+  "#fef3d8",
+  "#2f2148",
+  "#fadfa9"
+ ],
+ "paths": 11,
+ "nodes": 113,
+ "svg_kb": 4.4,
+ "contour_lost_pct": 0.0,
+ "silhouette_iou": 0.9986,
+ "palette_added": 0,
+ "soft_pairs": [],
+ "blend_pct": 1.2,
+ "reassigned_pct": 0.21,
+ "specks_merged": 0,
+ "fragments_merged": 0
+}

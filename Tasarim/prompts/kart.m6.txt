@@ -1,0 +1,8 @@
+LAYOUT: a 2x2 sticker sheet on a square canvas: exactly four separate illustrations, one per quadrant, each centered in its own quadrant and filling about 70% of it, all at a similar size. Wide empty background between them; nothing crosses the middle lines or touches the canvas edge. No frames, no borders, no panels around the stickers.
+The HERO (wherever it appears) is drawn exactly like the attached hero image (kahraman.duz.source.png): same mint-teal round blob body, leaf sprout, big glossy eyes, blush, lighter belly, short deep-teal feet. Other attached images, when named, show how that game object must look.
+
+BRIEF: four role stickers for a Unity beginner workshop card deck.
+Top-left: a cute slow snail with a lavender spiral shell and a fast cream bunny side by side, both facing right, the bunny with three short speed lines behind it.
+Top-right: a cute round alarm clock (coral-red body, two bells on top, cream face with only small dots and two hands, no numbers, two little feet) ringing, with small vibration lines on both sides.
+Bottom-left: a chunky wooden toy alphabet block showing one big indigo capital letter A on its front face, with a small empty cream speech bubble next to it.
+Bottom-right: a pop-up game window panel: a rounded rectangle in lavender with an indigo border and a plain cream title strip on top (no text), showing a small sad grey raincloud with tiny blue raindrops in the middle.

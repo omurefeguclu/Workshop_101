@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Tasarım hattı ZIP/Release arşivine girmez (yapımcı dosyaları)
+Tasarim/ export-ignore
+Kolaylastirici/ export-ignore

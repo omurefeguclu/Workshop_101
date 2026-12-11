@@ -1,0 +1,8 @@
+LAYOUT: a 2x2 sticker sheet on a square canvas: exactly four separate illustrations, one per quadrant, each centered in its own quadrant and filling about 70% of it, all at a similar size. Wide empty background between them; nothing crosses the middle lines or touches the canvas edge. No frames, no borders, no panels around the stickers.
+The HERO (wherever it appears) is drawn exactly like the attached hero image (kahraman.duz.source.png): same mint-teal round blob body, leaf sprout, big glossy eyes, blush, lighter belly, short deep-teal feet. Other attached images, when named, show how that game object must look.
+
+BRIEF: four role stickers for a Unity beginner workshop card deck.
+Top-left: a shiny golden hand bell ringing, tilted, with two cream music notes floating beside it.
+Top-right: a cute retro loudspeaker box (wood-brown box, round night-indigo speaker cone with a cream center) with three curved sound waves coming out to the right.
+Bottom-left: a colorful four-blade pinwheel toy on a stick (blades coral, sunflower yellow, mint, periwinkle) with two curved spin motion lines around it.
+Bottom-right: a small vintage movie camera on a little tripod on the left, pointed to the right at the HERO, who runs to the right in front of it.

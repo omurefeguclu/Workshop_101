@@ -1,0 +1,45 @@
+{
+ "name": "bayrak",
+ "mode": "clean",
+ "work_size": [
+  2661,
+  5322
+ ],
+ "scale": 3.0,
+ "key": "#fb07fa",
+ "colors": 8,
+ "palette": [
+  "#c1c9df",
+  "#fefefd",
+  "#fc7a2e",
+  "#fdd62b",
+  "#afb4ce",
+  "#e5ab02",
+  "#170f2a",
+  "#fefbe0"
+ ],
+ "paths": 11,
+ "nodes": 166,
+ "svg_kb": 5.9,
+ "contour_lost_pct": 0.0,
+ "silhouette_iou": 0.9967,
+ "palette_added": 0,
+ "soft_pairs": [
+  [
+   3.6,
+   20,
+   null,
+   false
+  ],
+  [
+   6.0,
+   0,
+   null,
+   false
+  ]
+ ],
+ "blend_pct": 1.81,
+ "reassigned_pct": 0.29,
+ "specks_merged": 35,
+ "fragments_merged": 8
+}

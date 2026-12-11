@@ -1,0 +1,34 @@
+{
+ "name": "bulutlar",
+ "mode": "clean",
+ "work_size": [
+  6516,
+  2172
+ ],
+ "scale": 3.0,
+ "key": "#04f903",
+ "colors": 3,
+ "palette": [
+  "#f4dff1",
+  "#c9b2e5",
+  "#2c2142"
+ ],
+ "paths": 9,
+ "nodes": 337,
+ "svg_kb": 11.7,
+ "contour_lost_pct": 0.0,
+ "silhouette_iou": 0.997,
+ "palette_added": 0,
+ "soft_pairs": [
+  [
+   2.6,
+   81,
+   0.84,
+   false
+  ]
+ ],
+ "blend_pct": 1.64,
+ "reassigned_pct": 0.33,
+ "specks_merged": 253,
+ "fragments_merged": 8
+}

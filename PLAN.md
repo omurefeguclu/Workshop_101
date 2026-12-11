@@ -1,7 +1,7 @@
 # Workshop_101 — OGAT "Parçaları Bağla" Unity projesi: yapım planı
 
 > **Ne:** OGAT Unity dersi (80 dk, 16–32 kişi, amfi, kod yazdırılmaz) için katılımcılara dağıtılacak Unity projesi. Oturum planı ve pedagojik gerekçe vault'ta: `OmurEfeGuclu-Life/50-Research/OGAT-Unity-Dersi-Parcalari-Bagla.md` (v2). **Bu dosya yalnız yapımı anlatır:** ne kurulacak, hangi script hangi alanla, hangi prefab hangi değerle, panel nasıl çalışacak, hangi sırayla ve nasıl test edilecek. Oturum akışı değişirse önce vault, sonra burası güncellenir.
-> **Durum:** v2, 19 Ekim 2026. Sprint 1 ve 2 kuruldu (Claude, Unity CLI ile): proje, 12 parça + yardımcılar, prefab'lar, `01-Baslangic`, `Cevaplar/Adim-1…8`, `Tam-Oyun`, `02-Bolum`, Kurulum Paneli, kartlar, README. Panel testleri ve oynanış testi geçti. Plandan sapmalar, verilen kararlar ve kalanlar **§10**'da. Sırada Sprint 3 (iki laptop, kuru prova) ve yayın öncesi temizlik (§10.4). Hazırlık takvimi: oturumdan −14 gün repo + panel v1, −10 gün iki laptopta test, −7 gün Discord duyurusu.
+> **Durum:** v3, 11 Aralık 2026. Sprint 1 ve 2 kuruldu (Claude, Unity CLI ile): proje, 12 parça + yardımcılar, prefab'lar, `01-Baslangic`, `Cevaplar/Adim-1…8`, `Tam-Oyun`, `02-Bolum`, Hızlı Kurulum Paneli, kartlar, README. Görseller `Tasarim/` hattıyla yenilendi (§7), parça kartları basıma hazır (`Kartlar/Basim/`), Pipeline paketi çıktı. Panel testleri ve oynanış testi geçti. Plandan sapmalar, verilen kararlar ve kalanlar **§10**'da. Sırada Sprint 3 (iki laptop, kuru prova) ve yayın (§10.4). Hazırlık takvimi: oturumdan −14 gün repo + panel v1, −10 gün iki laptopta test, −7 gün duyuru.
 
 ## 0. İlkeler (kod yazarken hep açık dursun)
 
@@ -16,7 +16,7 @@
 
 | Adım | Ne | Not |
 |---|---|---|
-| 1 | ~~Unity 6 LTS~~ → **Unity 6000.5.9f1** (Efe, 18 Eki; 6.5 LTS değil) → şablon **2D (Built-in Render Pipeline)**, URP değil | Kuruldu: `unity projects new … --template com.unity.template.2d`. Hub deep-link'i: `unityhub://6000.5.9f1/b57deb96f08d` |
+| 1 | ~~Unity 6 LTS~~ → ~~6000.5.9f1~~ (18 Eki) → **Unity 6000.6.9f1** (Efe, 11 Ara) → şablon **2D (Built-in Render Pipeline)**, URP değil | Kuruldu: `unity projects new … --template com.unity.template.2d`. 11 Ara'da 6000.6.9f1'e yükseltildi. Hub deep-link'i: `unityhub://6000.6.9f1/8c45277fb9c5` |
 | 2 | Proje adı `Workshop_101`, konum bu klasör | |
 | 3 | ~~Both~~ → **Active Input Handling: Input System Package (New)** | 6.5'te eski Input Manager her açılışta Console'a deprecation uyarısı basıyor ("Console temiz" testi düşer). Script'ler `Keyboard.current` okur; katılımcı kodu görmediği için fark yok (§10.2) |
 | 4 | Project Settings → Tags and Layers → Layer 6: **Zemin** · Tag: **Oyuncu** | Tag `Oyuncu`, trigger'larda `CompareTag("Oyuncu")` için; katılımcı tag'i elle koymaz, Oyuncu prefab'ında hazır |
@@ -31,11 +31,10 @@
 ```
 Workshop_101/
 ├─ README.md                         ← katılımcı için: 3 adımda aç, görev kartlarına link, SSS
-├─ ISTEK-KUTUSU.md                   ← "hangi parça eksikti" (oturum sonrası B işler)
 ├─ PLAN.md                           ← bu dosya (yapımcı için; dağıtılan ZIP'te kalabilir)
 ├─ Kartlar/
 │  ├─ Gorev-1-Yurume.md … Gorev-8-Ses-ve-His.md
-│  ├─ Gorev-M-Merkeze.md · Gorev-M-Arti-Bitmisler.md
+│  ├─ Gorev-M-Arti-Bitmisler.md
 │  ├─ Odev-Panelle-Kurulani-Sok-ve-Kur.md
 │  └─ Parca-Kartlari.md              ← 32 parça kartının basılacak metni (vault Ek 3'ten)
 ├─ Assets/
@@ -48,11 +47,11 @@ Workshop_101/
 │  │  │  ├─ Parcalar/  (12 MonoBehaviour, §4)
 │  │  │  └─ Yardimci/  Can · NoktaIsareti · TusIleYukle · WorkshopRecord.cs (gizli _Atolye nesnesinin component'i)
 │  │  ├─ Editor/
-│  │  │  ├─ SetupPanelWindow.cs      ← EditorWindow, menü "Atölye/Kurulum Paneli"
+│  │  │  ├─ SetupPanelWindow.cs      ← EditorWindow, menü "Atölye/Hızlı Kurulum Paneli"
 │  │  │  ├─ WorkshopInstaller.cs     ← Install(mechanic), GetStatus(mechanic), ön koşullar
 │  │  │  └─ WorkshopConfig.asset     ← ScriptableObject (WorkshopConfig.cs): prefab referansları + varsayılan değerler
 │  │  ├─ Prefabs/  (§5)
-│  │  ├─ Sprites/  Kenney + LISANS.md
+│  │  ├─ Sprites/  çizimler (Tasarim/ hattı) + LISANS.md
 │  │  └─ Audio/    topla.wav · kazan.wav · kaybet.wav
 │  └─ TextMesh Pro/                  ← Essentials import'u
 ├─ Packages/ · ProjectSettings/      ← Unity
@@ -79,7 +78,7 @@ Sahnede **olmayanlar** (Project'te prefab olarak bekler): Diken, Bayrak, Platfor
 
 ### 3.2 `Cevaplar/Adim-N` ve `Tam-Oyun`
 
-`Adim-N` = `01-Baslangic`'in N. görev kartına kadar bitmiş kopyası, **elle** kurulmuş (panelle değil; panelin doğruluğu bunlara karşı test edilir). `Tam-Oyun` = Adim-8 + Merkeze kartındaki örnek değerlerden biri; perdede oynanan sahne. Build listesine girmez. Her cevap sahnesinde Hierarchy'de en üstte boş bir nesne: `>> CEVAP SAHNESİ — bak, karşılaştır, kendi sahnene dön`.
+`Adim-N` = `01-Baslangic`'in N. görev kartına kadar bitmiş kopyası, **elle** kurulmuş (panelle değil; panelin doğruluğu bunlara karşı test edilir). `Tam-Oyun` = Adim-8 + Tehlike'de Can Düşür + Bitiş süreyi durdurur; perdede oynanan sahne. Build listesine girmez. Her cevap sahnesinde Hierarchy'de en üstte boş bir nesne: `>> CEVAP SAHNESİ — bak, karşılaştır, kendi sahnene dön`.
 
 ### 3.3 `02-Bolum`
 
@@ -94,7 +93,7 @@ Ortak: `namespace Workshop { }` (eski Unity sürümleri için blok namespace) ·
 | `Hareket2D` | girdiyi okur, karakteri sağa sola yürütür, zıplatır | `hiz` float 6 · `ziplamaGucu` float ~~12~~ **15** (yerçekimi −25 ile ~4,4 birim; §10.2) · `zeminKatmani` LayerMask (boş) | `Update`: ~~`Input.GetAxisRaw`~~ `Keyboard.current` (←/→, A/D; zıplama Boşluk/W/↑) → `FixedUpdate`'te `rb.linearVelocity = (x*hiz, rb.linearVelocity.y)`; `Space` → yerdeyse `rb.linearVelocity.y = ziplamaGucu`. Yerde mi: `Physics2D.OverlapCircle(ayak, 0,15, zeminKatmani)`; ayak = collider alt orta. Sprite yöne göre flipX. Oyuncu'daki hazır Animator'a `Speed`, `Grounded`, `VerticalSpeed` yollar. Zıplama hissi (Inspector'da değil): 0,1 sn coyote time, 0,12 sn zıplama tamponu, tuş erken bırakılınca kısa zıplama, düşerken 1,6× yerçekimi. | `[RequireComponent(typeof(Rigidbody2D))]` **koyma**: katılımcı Rigidbody'yi kendi ekliyor; Rigidbody yoksa `Awake`'te `Debug.LogWarning("Oyuncu'da Rigidbody 2D yok — Görev kartı 1, adım 2")`. Rigidbody'de Freeze Rotation Z'yi `Awake`'te kodla **ayarlama**; kartta elle var (ders). |
 | `Toplanabilir` | oyuncu değince yok olur, puan verir, ses çalar | `puan` int 1 · `ses` AudioClip (boş) | `OnTriggerEnter2D` → tag Oyuncu ise `Skor.Instance?.Ekle(puan)`; ses varsa `AudioSource.PlayClipAtPoint`; `Destroy(gameObject)`. | Collider Is Trigger kapalıysa `OnCollisionEnter2D` ile de çalışsın mı? **Hayır**: kartın "Is Trigger" adımı ders. Ama `Start`'ta trigger kapalıysa `LogWarning("Elma'nın Collider'ında Is Trigger kapalı — Görev kartı 2, adım 1")`. |
 | `Skor` | puanı tutar, metne yazar; hedef puana ulaşınca bir şey tetikler | `metin` TMP_Text (boş) · `hedefPuan` int 0 (0 = hedef yok) · `hedefeUlasinca` UnityEvent | Basit singleton (`public static Skor Instance`, `Awake`'te atanır; ikinci Skor varsa uyarı). `Ekle(int)`: toplam += ; metin varsa `metin.text = toplam.ToString()`; hedef > 0 ve toplam ≥ hedef ve henüz tetiklenmediyse `hedefeUlasinca.Invoke()`. Metin boşsa `LogWarning("Skor'un Metin alanı boş — Görev kartı 2, adım 6")`. | UI_Skor prefab'ında hazır, Metin alanı **boş** bırakılır (katılımcı sürükler). |
-| `Tehlike` | oyuncu değince başlangıç noktasına ışınlar ya da canı azaltır | `baslangicNoktasi` Transform (boş) · `canDusur` bool false | `OnTriggerEnter2D` ve `OnCollisionEnter2D` **ikisi de** (diken trigger ya da katı olabilir): tag Oyuncu → `canDusur` ise `Can.Instance?.Dus()`; `Can` kalan 0'a düştüyse Can kendi event'ini atar; her durumda oyuncuyu `baslangicNoktasi.position`'a taşı ve `rb.linearVelocity = 0`. Nokta boşsa uyarı ("Görev kartı 3, adım 3"). | `Can` küçük yardımcı script (UI_Can prefab'ında; `can` int 3, `metin`, `bitince` UnityEvent). Yalnız Merkeze kartında kullanılır; parça kartı yok. |
+| `Tehlike` | oyuncu değince başlangıç noktasına ışınlar ya da canı azaltır | `baslangicNoktasi` Transform (boş) · `canDusur` bool false | `OnTriggerEnter2D` ve `OnCollisionEnter2D` **ikisi de** (diken trigger ya da katı olabilir): tag Oyuncu → `canDusur` ise `Can.Instance?.Dus()`; `Can` kalan 0'a düştüyse Can kendi event'ini atar; her durumda oyuncuyu `baslangicNoktasi.position`'a taşı ve `rb.linearVelocity = 0`. Nokta boşsa uyarı ("Görev kartı 3, adım 3"). | `Can` küçük yardımcı script (UI_Can prefab'ında; `can` int 3, `metin`, `bitince` UnityEvent). Yalnız M+ kartında (zor mod) ve Tam-Oyun'da kullanılır; parça kartı yok. |
 | `Bitis` | oyuncu değince bir şey tetikler | `dokununca` UnityEvent · `birKez` bool true | `OnTriggerEnter2D` tag Oyuncu → `dokununca.Invoke()`; birKez ise collider'ı kapat. | Bayrak prefab'ında collider Is Trigger **açık** hazır. |
 | `SahneYukle` | sahneyi yeniden yükler ya da adı verilen sahneyi açar | `sahneAdi` string "" | `public void Yukle()`: ad boşsa aktif sahneyi yeniden yükle, doluysa `SceneManager.LoadScene(sahneAdi)`; sahne build listesinde yoksa `LogError` anlaşılır mesaj. `public void YenidenBaslat()` ayrı metot (event menüsünde iki seçenek görünsün). | Event'ten çağrılır; parametresiz public metotlar. |
 | `Uretici` | bir prefab'ı belirli aralıkla, rastgele yerden üretir | `prefab` GameObject (boş) · `aralik` float 1 · `genislik` float 8 · `omur` float 6 | `InvokeRepeating` yerine coroutine (aralık Inspector'da Play'de değişince etkisin): her `aralik` sn `Instantiate(prefab, pos + (Random.Range(-g/2, g/2), 0))`; üretilen nesneye `Destroy(obj, omur)`. Prefab boşsa uyarı ("Görev kartı 5, adım 2"). Scene'de Gizmo: üretim çizgisi (Gizmos.DrawLine). | Diken prefab'ında Rigidbody 2D (Gravity Scale 1, Freeze Rotation) **hazır** olmalı ki düşsün; K3'te yere konan diken için Rigidbody düşmesin diye **Body Type: Kinematic**? Hayır: tek Diken prefab'ı; K3'te yere koyunca zeminle çarpışır ve durur (dynamic). Kinematik ayrımı yapma. |
@@ -121,14 +120,14 @@ Ortak: `namespace Workshop { }` (eski Unity sürümleri için blok namespace) ·
 | `NoktaA`, `NoktaB` | NoktaIsareti | | K6: sahneye koyar, konumlandırır. |
 | `UI_Skor` | Canvas (Screen Space Overlay, Scaler: Scale With Screen Size 1920×1080) → `SkorMetni` (TMP, sağ üst, "0", 48pt) · Canvas'ta **Skor** component'i, Metin alanı **boş** | | K2: sahneye sürükler, SkorMetni'ni Metin alanına bağlar. |
 | `UI_Sure` | Canvas → `SureMetni` (TMP, üst orta) · **Zamanlayici** (Metin bağlı, Süre 30, Bitince boş) | | K7: sahneye sürükler, Bitince'ye Panel_Kaybettin bağlar. |
-| `UI_Can` | Canvas → `CanMetni` ("♥♥♥") · **Can** | | Merkeze (tehlike bloğu). |
+| `UI_Can` | Canvas → `CanMetni` ("♥♥♥") · **Can** | | M+ kartı (zor mod), Tam-Oyun. |
 | `Panel_Kazandin` | Canvas → Panel (yarı saydam tam ekran) → TMP "KAZANDIN" + küçük "R: baştan" · **kapalı** (SetActive false) · üstünde SahneYukle (sahneAdi boş) + küçük `TusIleYukle` (R'ye basınca Yukle) | | K4: sahneye sürükler (kapalı kalır), Bitis event'inde SetActive(true). |
 | `Panel_Kaybettin` | aynı, "KAYBETTİN" | | K7. |
 | `Uretici` | boş nesne + **Uretici** component (Prefab boş, Aralık 1, Genişlik 8) | konum (0, 6) | K5: sahneye sürükler, Prefab'a Diken verir. |
 
 Tek Canvas mı, çok Canvas mı? **Çok Canvas** (her UI prefab'ı kendi Canvas'ıyla): katılımcı "Canvas içine koy" adımı yaşamasın; Overlay Canvas'lar üst üste sorunsuz çalışır. Sort Order: Skor 0, Süre 0, paneller 10.
 
-## 6. Kurulum Paneli (`Assets/_Atolye/Editor/`)
+## 6. Hızlı Kurulum Paneli (`Assets/_Atolye/Editor/`)
 
 **Amaç (vault §Ek 4):** gelmeyen grupların mekaniklerini tek tıkla kurmak (oturumun 62. dakikası) + yetişme modu ("bu adıma kadar kur", yalnız yardımcı onayıyla).
 
@@ -164,7 +163,7 @@ Teknik notlar: `Undo.RegisterCompleteObjectUndo` + `Undo.AddComponent` + `Undo.R
 
 ### 6.3 `SetupPanelWindow` (EditorWindow)
 
-`[MenuItem("Atölye/Kurulum Paneli")]`. Çizim: üstte tek satır uyarı (*"Elle yapmadan basma; adımın sahibine sor."*); sekiz satır: `Toggle` + mekanik adı + Durum etiketi (renkli: eksik gri, kısmen sarı, kurulu yeşil; `GetStatus` her `OnGUI`'de değil, `OnFocus`/`OnHierarchyChange`'de yenilenir); altta **"Seçilenleri kur"** (seçili ve kurulu olmayanları sırayla kurar); ayırıcı; `IntPopup` 1–8 + **"Bu adıma kadar kur"** (onay dialogu: *"Çekirdek adımlara da dokunur. Yardımcı onayladı mı?"* Evet/Vazgeç). En altta küçük: "Panelle kurulanlar: …" (`WorkshopRecord`'dan). Sahne `01-Baslangic`/`02-Bolum` değilse panel pasif: *"Bu panel yalnız atölye sahnelerinde çalışır."*
+`[MenuItem("Atölye/Hızlı Kurulum Paneli")]`. Çizim: üstte tek satır uyarı (*"Elle yapmadan basma; adımın sahibine sor."*); sekiz satır: `Toggle` + mekanik adı + Durum etiketi (renkli: eksik gri, kısmen sarı, kurulu yeşil; `GetStatus` her `OnGUI`'de değil, `OnFocus`/`OnHierarchyChange`'de yenilenir); altta **"Seçilenleri kur"** (seçili ve kurulu olmayanları sırayla kurar); ayırıcı; `IntPopup` 1–8 + **"Bu adıma kadar kur"** (onay dialogu: *"Çekirdek adımlara da dokunur. Yardımcı onayladı mı?"* Evet/Vazgeç). En altta küçük: "Panelle kurulanlar: …" (`WorkshopRecord`'dan). Sahne `01-Baslangic`/`02-Bolum` değilse panel pasif: *"Bu panel yalnız atölye sahnelerinde çalışır."*
 
 ### 6.4 `WorkshopRecord` (runtime, `_Atolye` nesnesinde)
 
@@ -172,7 +171,7 @@ Teknik notlar: `Undo.RegisterCompleteObjectUndo` + `Undo.AddComponent` + `Undo.R
 
 ## 7. Görseller, ses, metin
 
-- **Sprite (uygulanan, §10.1):** kodla üretilmiş piksel yer tutucular + 15 karelik Oyuncu animasyonu + 5 katmanlı arka plan. **İlk plan:** Kenney "Pixel Platformer" ya da "Platformer Pack Redux" (CC0). `Sprites/LISANS.md`: paket adı, kenney.nl, CC0, "kredi gerekmez, yine de teşekkür". Pixel art'ta Filter Mode Point, Compression None, PPU paketle uyumlu (16 ya da 64).
+- **Sprite (uygulanan):** `Tasarim/` hattında üretilen çizimler: Codex imagegen düz renkli (chroma key) zeminde çizer, vtracer vektöre çevirir, `unity_teslim.py` PNG'yi ve `.meta`'yı yazar (GUID ve kare kimlikleri korunur, sahnelere dokunulmaz). 256 px = 1 birim, Bilinear, mipmap; Oyuncu 4 × 4 sayfa, 15 kare (384 px hücre: krem kenar + parlama); 5 katmanlı arka plan döşenir, oyuncu öne çıksın diye %35 koyulaştırılıp hafifçe bulanıklaştırılmış (Efe, 11 Ara). Ayrıntı ve komutlar `Tasarim/BENIOKU.md`, lisans `Sprites/LISANS.md`.
 - **Ses:** Kenney "Interface Sounds" / "Impact Sounds" (CC0): topla, kazan, kaybet. Küçük, mono, wav.
 - **Font:** TMP varsayılan (LiberationSans SDF) — Türkçe karakterler var; "KAZANDIN/KAYBETTİN" büyük harf, İ sorun çıkarırsa "KAYBETTIN" yazma, fallback font tablosu ekle.
 - **Kartlar/**: vault'taki Ek 1 (görev kartları) ve Ek 3 (parça kartları) metinleri buraya **kopyalanır**, yazım tekleşir: kart değerleri = `WorkshopConfig.asset` değerleri.
@@ -194,8 +193,8 @@ Teknik notlar: `Undo.RegisterCompleteObjectUndo` + `Undo.AddComponent` + `Undo.R
 
 ## 9. Karar bekleyen noktalar → durum (19 Eki)
 
-1. **Diken prefab'ında Tehlike baştan var mı?** → **Uygulandı: evet** (öneri; Efe "planın tamamını yap" dedi, ayrıca sormadım). K3 kartı "Diken'i 3 kez koy, birlikte seç, Baslangic Noktasi'nı bağla" oldu. Uretici'nin yağdırdığı dikenlerin noktası boş kalıyor; Tehlike, sahnedeki dikenlerden birine bağlanmış noktayı onlar için de kullanıyor (sahnede hiçbiri bağlı değilse uyarı verir, yani K3'ün adımı hâlâ gerekli). **Kalan:** vault Ek 1 K3 satırı ("Add Component → Tehlike") güncellenmedi; vault'a dokunmadım.
-2. **Unity tam sürümü** → **6000.5.9f1** (Efe). 6.5 LTS değil; 6.0–6.4'te açılıp açılmadığı Sprint 3'te bir kez denenmeli (§10.4).
+1. **Diken prefab'ında Tehlike baştan var mı?** → **Uygulandı: evet** (öneri; Efe "planın tamamını yap" dedi, ayrıca sormadım). K3 kartı "Diken'i 3 kez koy, birlikte seç, Baslangic Noktasi'nı bağla" oldu. Uretici'nin yağdırdığı dikenlerin noktası boş kalıyor; Tehlike, sahnedeki dikenlerden birine bağlanmış noktayı onlar için de kullanıyor (sahnede hiçbiri bağlı değilse uyarı verir, yani K3'ün adımı hâlâ gerekli). Vault Ek 1 K3 buna göre.
+2. **Unity tam sürümü** → **6000.6.9f1** (Efe, 11 Ara; önce 6000.5.9f1). Daha eski bir Unity 6'da açılıp açılmadığı bir kez denenmeli (§10.4).
 3. **Türkçe Inspector adları** → **otomatik adlar** ("Ziplama Gucu", "Baslangic Noktasi"). `[InspectorName]` Unity'de yalnız enum değerlerinde çalışıyor, alanlarda işe yaramıyor; kartlar Inspector'daki yazımla birebir.
 4. **Panelin oturumdaki yeri** → açık (kodu etkilemiyor).
 5. **Repo adı** → açık. GitHub repo'su açılmadı, Release/ZIP yapılmadı (yayın = Efe'nin onayı).
@@ -204,21 +203,21 @@ Teknik notlar: `Undo.RegisterCompleteObjectUndo` + `Undo.AddComponent` + `Undo.R
 
 ### 10.1 Ne kuruldu
 
-- **Proje:** `unity projects new` ile 6000.5.9f1 + `com.unity.template.2d`. Kaldırılan paketler: collab-proxy, visualscripting, timeline, multiplayer.center, test-framework (Pipeline paketi test-framework'ü bağımlılık olarak yine çekiyor; §10.4). Şablonun `SampleScene`'i ve `InputSystem_Actions` dosyası silindi. Tag `Oyuncu`, Layer 6 `Zemin`, Enter Play Mode varsayılan, Dynamic Batching kapalı (6.5'te uyarı basıyordu), TMP Essentials import edildi, `.gitignore`.
-- **Görseller ve sesler:** Kenney indirmedim (dosya indirmek onay ister); `Araclar/PlaceholderArt.cs` 16×16 piksel yer tutucular ve chiptune sesler üretti, CC0. Kenney'e geçiş: `Sprites/LISANS.md`.
+- **Proje:** `unity projects new` ile 6000.5.9f1 + `com.unity.template.2d`; 11 Ara'da 6000.6.9f1'e yükseltildi (paket kilidi ve ProjectSettings Unity'nin yazdığı hâliyle; inputsystem 1.20.1, ugui 2.6.0). Kaldırılan paketler: collab-proxy, visualscripting, timeline, multiplayer.center, test-framework (Pipeline paketi test-framework'ü bağımlılık olarak yine çekiyor; §10.4). Şablonun `SampleScene`'i ve `InputSystem_Actions` dosyası silindi. Tag `Oyuncu`, Layer 6 `Zemin`, Enter Play Mode varsayılan, Dynamic Batching kapalı (6.5'te uyarı basıyordu), TMP Essentials import edildi, `.gitignore`.
+- **Görseller ve sesler:** görseller `Tasarim/` hattından (§7); sesler `Araclar/PlaceholderArt.cs`'in chiptune yer tutucuları, CC0.
 - **Animasyon ve arka plan (26 Eki):** Oyuncu için 15 karelik sprite sayfası (`Sprites/Oyuncu.png`: 8 bekleme, 4 koşu, 1 zıplama, 2 düşme) ve `Animasyon/` altında klipler + `Oyuncu.controller`; Animator `01-Baslangic`'te hazır, `Hareket2D` K1'de eklenince beslemeye başlar. Arka plan: alacakaranlık gökyüzü (yıldızlı, dithering'li), ay, bulutlar, karlı dağlar, çam ağaçlı tepeler; `Paralaks` (`Scripts/Yardimci/`) ile katmanlar kamerayı farklı oranlarda izler. Zemin 36 birime genişledi, altına toprak eklendi (K8'de kamera takip edince boşluk görünmesin).
 - **Script'ler:** 12 parça (`Scripts/Parcalar/`) + `Can`, `NoktaIsareti`, `TusIleYukle`, `WorkshopRecord` (`Scripts/Yardimci/`). Dil kuralı ilke 2'de (19 Eki'de kod içi İngilizceye çevrildi; Inspector adları değişmedi).
-- **Prefab'lar:** §5'teki 11 prefab + `UI_Can` + `_Panel/Elma_Panel`. **Sahneler:** `01-Baslangic`, `02-Bolum` (iki hareketli platform, biri dikey asansör; Tam-Oyun'la aynı parça seti), `Cevaplar/Adim-1…8`, `Cevaplar/Tam-Oyun` (= Adim-8 + Merkeze "Tehlike: Can Düşür" + Bitiş süreyi durdurur). Build listesi: 01, 02.
-- **Panel:** `Editor/WorkshopConfig.cs` (+ `.asset`), `WorkshopInstaller.cs`, `SetupPanelWindow.cs`; menüler `Atölye/Kurulum Paneli`, `Atölye/Kaydı Göster`. Namespace `Workshop.EditorTools`.
-- **Metinler:** `Kartlar/` (8 görev + M + M+ + ödev + 32 parça kartı), `README.md`, `ISTEK-KUTUSU.md`.
-- **Araçlar:** `Araclar/` (Assets dışında; `BENIOKU.md`): `SceneBuilder.cs` prefab'ları ve bütün sahneleri baştan kurar, `PanelTests.cs` panel testleri, `PlayProbe.cs` play mode yardımcıları (zıplama testi dahil), `PlaceholderArt.cs` görseller, Oyuncu animasyonu, arka plan, sesler.
+- **Prefab'lar:** §5'teki 11 prefab + `UI_Can` + `_Panel/Elma_Panel`. **Sahneler:** `01-Baslangic`, `02-Bolum` (iki hareketli platform, biri dikey asansör; Tam-Oyun'la aynı parça seti), `Cevaplar/Adim-1…8`, `Cevaplar/Tam-Oyun` (= Adim-8 + Tehlike'de Can Düşür + Bitiş süreyi durdurur). Build listesi: 01, 02.
+- **Panel:** `Editor/WorkshopConfig.cs` (+ `.asset`), `WorkshopInstaller.cs`, `SetupPanelWindow.cs`; menüler `Atölye/Hızlı Kurulum Paneli`, `Atölye/Kaydı Göster`. Namespace `Workshop.EditorTools`.
+- **Metinler:** `Kartlar/` (8 görev + M+ + ödev + 32 parça kartı), `README.md`.
+- **Araçlar:** `Araclar/` (Assets dışında; `BENIOKU.md`): `SceneBuilder.cs` prefab'ları ve bütün sahneleri baştan kurar, `PanelTests.cs` panel testleri, `PlayProbe.cs` play mode yardımcıları (zıplama testi dahil), `PlaceholderArt.cs` ilk piksel görseller, Oyuncu animasyonu ve sesler (`Run` yeni görselleri ezer, `BENIOKU.md`).
 
 ### 10.2 Plandan sapmalar (neden)
 
 | Plan | Uygulama | Neden |
 |---|---|---|
 | Active Input Handling: Both, eski `Input` API | Input System, `Keyboard.current` | 6.5'te Input Manager her açılışta deprecation uyarısı veriyor; "Console temiz" testi. Katılımcı kodu görmüyor. |
-| Zıplama 12, yerçekimi −9,81 | **Ziplama Gucu 15, yerçekimi −25** (Project Settings → Physics 2D) | 19 Eki'deki 8 değeri sol platforma yetmiyordu (3,26 birim yükselme, gereken 3,3) ve zıplama çok süzülüyordu. Şimdi ~4,4 birim yükselip ~1 sn'de iniyor; testte 01'deki iki sabit platforma ve hareketli platforma, 02'deki bütün platformlara çıkılıyor (`PlayProbe.JumpTest`). Merkeze kartındaki Gravity Scale 0,3 / 4 deneyleri bu tabana göre yine ay / ağır hissi veriyor. |
+| Zıplama 12, yerçekimi −9,81 | **Ziplama Gucu 15, yerçekimi −25** (Project Settings → Physics 2D) | 19 Eki'deki 8 değeri sol platforma yetmiyordu (3,26 birim yükselme, gereken 3,3) ve zıplama çok süzülüyordu. Şimdi ~4,4 birim yükselip ~1 sn'de iniyor; testte 01'deki iki sabit platforma ve hareketli platforma, 02'deki bütün platformlara çıkılıyor (`PlayProbe.JumpTest`). Sayı dakikasındaki Gravity Scale 0,3 / 4 deneyleri bu tabana göre yine ay / ağır hissi veriyor. |
 | Hareket2D: düz hız ataması | + coyote time, zıplama tamponu, erken bırakınca kısa zıplama, düşerken 1,6× yerçekimi | Standart platform hissi; Inspector'a alan eklemeden (kartlar yalnız Hiz ve Ziplama Gucu'nden söz ediyor). |
 | Diken: Box Collider 2D, Is Trigger açık | Circle Collider 2D, **katı**; Rigidbody'de Linear Damping 3 | Trigger + dinamik Rigidbody'li diken K3'te zeminden düşüp kayboluyordu. Tehlike zaten çarpışmayı da dinliyor. |
 | HareketliPlatform: Oyuncu'yu parent yap | Platformun her adımdaki yer değişimi üstündeki Oyuncu'ya eklenir | Dinamik Rigidbody'yi parent'lamak Unity'de güvenilir değil; test: Oyuncu platformla birlikte gidiyor, "yerde" sayılıyor. Platform hızı birim/saniye (PingPong mesafeye bölünür). |
@@ -233,12 +232,12 @@ Teknik notlar: `Undo.RegisterCompleteObjectUndo` + `Undo.AddComponent` + `Undo.R
 - **Panel (`Araclar/PanelTests.cs`): HEPSİ GEÇTİ** (19 Eki, İngilizceye çeviriden sonra yeniden koşuldu). Her mekanik tek başına boş sahnede (ön koşullarıyla) · ikinci basış değişiklik yapmıyor · Ctrl+Z tek adımda geri alıyor · Adim-4 üstünde 5–8'in 15 alt kümesi (kayıt = tam o alt küme, çekirdeğe dokunmuyor) · "bu adıma kadar" 1…8 → **elle kurulan `Adim-N` ile component sırası, alan değerleri ve event satırları birebir aynı** · yarım adım (Rigidbody var, Hareket2D yok) tamamlanıyor, çift Rigidbody yok.
 - **Oynanış (Tam-Oyun, Play mode, CLI ile):** yürüme (hız 6), zıplama, elma toplama → skor, dikene değince başa dönme + can düşmesi, düşen dikenler, hareketli platformda taşınma, kamera takibi, bayrakta Kazandın + oyun durur, süre bitince Kaybettin, R ile baştan. Console'da hata/uyarı yok; açılışta da yok.
 - **Windows build (StandaloneWindows64):** başarılı, 0 hata; tek uyarı Pipeline paketinden ("No RuntimePipelineConfig"), paket kalkınca gider. Build'de yalnız 01 ve 02 var; Editor klasörü build'i bozmuyor. (Build sırasında Pipeline'ın çektiği performans test paketi `Assets/Resources`'a geçici dosya yazıp siliyor; bir sebep daha §10.4.1 için.)
+- **11 Ara, Mac, Unity 6000.6.9f1 (repo kopyasında):** Pipeline'sız manifest ile açılış ve derleme temiz (0 hata, 0 uyarı). Yeni görsellerle `Tam-Oyun`'da batch modda oynanış çekimi: yürüme, zıplama, elma → skor, düşen diken, can bitince Kaybettin; `Kazandın` ve `02-Bolum` sahnede. Pipeline manifest'teyken oturum açmamış Unity'de *"Cannot install package. You are not signed in"* penceresi çıktı: katılımcının ilk açılışında da çıkacaktı, paket bu yüzden kalktı. Aynı gün repo 6000.6.9f1'e yükseltildi (batch açılış ve editör açılışı 0 hata, 0 uyarı).
 - **Yapılmadı:** iki laptop (Windows + Mac, düşük donanım), sıfırdan açılış süresi, Unity bilmeyen birinin kartlarla kuru provası, kart süreleri, panel penceresinin ekranda gözle kontrolü (pencere komut satırından görüntülenemiyor), TMP'siz açılış.
 
 ### 10.4 Yayın öncesi (ZIP / GitHub'dan önce)
 
-1. **`com.unity.pipeline` paketini kaldır** (`Packages/manifest.json`; Unity CLI bağlantısı için eklendi, deneysel; test-framework'ü de o çekiyor). Kaldırınca bir kez açıp Console'un temiz olduğuna bak.
-2. `Library/`, `Logs/`, `UserSettings/`, `Builds/` ZIP'e girmesin (`.gitignore` hazır).
-3. 6000.5.9f1 dışındaki bir Unity 6 sürümünde (ör. 6000.3) bir kez aç; paket ya da modül hatası çıkarsa README'nin SSS'ine yaz.
-4. Kenney görselleri istenirse `Sprites/LISANS.md`'deki üç adım.
-5. Vault Ek 1 K3 satırını §9.1'e göre güncelle.
+1. `Library/`, `Logs/`, `UserSettings/`, `Builds/` ZIP'e girmesin (`.gitignore` hazır). `Tasarim/` de girmez (`.gitattributes` → `export-ignore`).
+2. Proje 6000.6.9f1'de; katılımcı bu sürümü kurar. Başka bir Unity 6 sürümüyle (ör. 6000.5) bir kez aç, Console'a bak; hata çıkarsa README'nin SSS'ine yaz.
+3. Kartları bas: `Kartlar/Basim/BENIOKU.md`. Kolaylaştırıcı rehberi (ders akışı, 9 sayfa): `Kolaylastirici/Parcalari-Bagla-Ders-Akisi.pdf`, kaynağı `Tasarim/akis/`.
+4. GitHub repo'su ve Release ZIP'i (yayın = Efe'nin onayı).

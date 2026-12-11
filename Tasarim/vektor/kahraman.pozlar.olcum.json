@@ -1,0 +1,32 @@
+{
+ "name": "kahraman.pozlar",
+ "mode": "clean",
+ "work_size": [
+  5322,
+  2661
+ ],
+ "scale": 3.0,
+ "key": "#fa0ffa",
+ "colors": 8,
+ "palette": [
+  "#f8b680",
+  "#fafafa",
+  "#a9ecd9",
+  "#78bd42",
+  "#1a1a18",
+  "#23977d",
+  "#50cdb0",
+  "#28153f"
+ ],
+ "paths": 112,
+ "nodes": 1400,
+ "svg_kb": 47.2,
+ "contour_lost_pct": 0.01,
+ "silhouette_iou": 0.9937,
+ "palette_added": 0,
+ "soft_pairs": [],
+ "blend_pct": 4.51,
+ "reassigned_pct": 0.71,
+ "specks_merged": 13,
+ "fragments_merged": 0
+}

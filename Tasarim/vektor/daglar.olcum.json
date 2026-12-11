@@ -1,0 +1,28 @@
+{
+ "name": "daglar",
+ "mode": "clean",
+ "work_size": [
+  5322,
+  2661
+ ],
+ "scale": 3.0,
+ "key": "#04f905",
+ "colors": 4,
+ "palette": [
+  "#fef2d9",
+  "#575dbd",
+  "#747dd7",
+  "#2c2243"
+ ],
+ "paths": 11,
+ "nodes": 280,
+ "svg_kb": 10.0,
+ "contour_lost_pct": 0.01,
+ "silhouette_iou": 0.997,
+ "palette_added": 0,
+ "soft_pairs": [],
+ "blend_pct": 1.6,
+ "reassigned_pct": 0.21,
+ "specks_merged": 0,
+ "fragments_merged": 0
+}

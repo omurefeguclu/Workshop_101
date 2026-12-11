@@ -1,0 +1,30 @@
+{
+ "name": "elma",
+ "mode": "clean",
+ "work_size": [
+  3762,
+  3762
+ ],
+ "scale": 3.0,
+ "key": "#fb04fb",
+ "colors": 6,
+ "palette": [
+  "#ec4c55",
+  "#fefdfd",
+  "#c22b3a",
+  "#b9773f",
+  "#74ba47",
+  "#2b243e"
+ ],
+ "paths": 6,
+ "nodes": 115,
+ "svg_kb": 4.4,
+ "contour_lost_pct": 0.0,
+ "silhouette_iou": 0.9982,
+ "palette_added": 0,
+ "soft_pairs": [],
+ "blend_pct": 1.24,
+ "reassigned_pct": 0.13,
+ "specks_merged": 0,
+ "fragments_merged": 0
+}

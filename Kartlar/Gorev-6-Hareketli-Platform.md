@@ -1,6 +1,6 @@
-# Görev kartı 6 — Hareketli platform
+# Görev kartı 6: Hareketli platform
 
-> Herkes kendi laptopunda. Yeşil söyler, dokunmaz. **Bu adımın sahibi: Hareketli platform bloğu.**
+> Herkes kendi laptopunda, perdeyle birlikte kurar. **Bu adımın sahibi: Hareketli platform bloğu.**
 
 **Hedef:** iki nokta arasında gidip gelen, üstüne binince seni de taşıyan platform.
 
@@ -19,5 +19,9 @@
 - **Platform ekrandan çıkıyor** → NoktaA/NoktaB kameranın dışında; içeri taşı.
 
 Cevap sahnesi: `Cevaplar/Adim-6`
+
+## Sayı dakikası (adımın sonunda)
+
+Play'e bas, şu sayılarla oyna: **Hiz** (1-6) · NoktaA ile NoktaB arası mesafe (3-8 birim). Aralığın dışına çıkmak serbest. Bloğunuz birini seçsin, Play'i durdurun; sözcünüz sayıyı söyler, perdedeki oyuna o sayı girer.
 
 **Zilde:** *"Platformla giden el kaldırsın."*
